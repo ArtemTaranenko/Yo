@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+    <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    </head>
+    <body>
+        <div class="w3-content" style="max-width:1500px">
+            <header class="w3-panel w3-center w3-opacity">
+                <nav class="w3-bar w3-border">
+                    <a class="w3-bar-item w3-button" asp-controller="Home" asp-action="Index"> Home</a>
+                    <a class="w3-bar-item w3-button" asp-controller="Category" asp-action="Add">Dodaj kategorie </a>
+                    <a class="w3-bar-item w3-button" asp-controller="Tag" asp-action="Add"> Dodaj Tag</a>
+                    <a class="w3-bar-item w3-button" asp-controller="Article" asp-action="Add"> Dodaj Artykuł</a>
+                </nav>
+
+            </header>
+        <main>
+            @RenderBody()
+        </main>
+
+        <footer class="w3-panel w3-center">
+            &copy; 2026
+        </footer>
+        </div>
+    </body>
+</html>

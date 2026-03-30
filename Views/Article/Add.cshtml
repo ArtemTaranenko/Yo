@@ -1,0 +1,31 @@
+﻿@model Prep.Models.Article;
+
+<h1> Dodaj artykuł </h1>
+
+<form asp-action="Add" method="post">
+    <p>
+        <label asp-for="Title"> Tytuł </label>
+        <input asp-for="Title" class="w3-input w3-border" />
+    </p>
+    <p>
+        <label asp-for="Price"> Cena </label>
+        <input asp-for="Price" class="w3-input w3-border" />
+    </p>
+    <p>
+        <label asp-for="Category"> Kategoria</label>
+        <select asp-for="CategoryId" asp-items="@ViewBag.Categories" class="w3-input w3-border"></select>
+    </p>
+    <div>
+        <label asp-for="Tags"> Tagi: </label>
+        @foreach (var tag in ViewBag.Tags)
+            {
+                <p>
+                    <label> @tag.Text</label>
+                    <input type ="checkbox" name="Tags" value="@tag.Value" class="w3-check" />
+                </p>
+            }
+    </div>
+    <p>
+        <button type="submit" class="w3-btn w3-green"> Dodaj</button>
+    </p>
+</form>

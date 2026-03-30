@@ -1,0 +1,14 @@
+﻿@model Prep.Models.Category
+
+<h1> Usuwanie kategorii @Model.Name </h1>
+
+<form asp-action="Delete" method="post">
+    <p> Czy na pewno chcesz usunąc kategorie? </p>
+    <input type="hidden" asp-for="Id" />
+    <p>
+        <button type ="submit" name="decision" value="Accept" class="w3-btn w3-border w3-green"> Tak </button>
+     </p>
+     <p>
+        <button type="submit" name="decision" value="Decline" class="w3-btn w3-border w3-red"> Nie</button>
+     </p>
+</form>

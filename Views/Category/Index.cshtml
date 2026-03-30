@@ -1,0 +1,15 @@
+﻿
+
+<h1> Kategorie: </h1>
+
+@foreach (var category in Model)
+{
+    <div class="w3-card" style="margin:10px">
+        <header class="w3-card w3-purple">
+            Nazwa: @category.Name
+        </header>
+        <p>
+            <a asp-controller="Category" asp-action="Delete" asp-route-id="@category.Id"> Delete</a>
+        </p>
+    </div>
+}
